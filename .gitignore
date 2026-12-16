@@ -1,0 +1,45 @@
+# Secrets & Local Configuration
+.env
+*.env
+!.env.example
+esp32/config.py
+esp32/wifi.json
+
+# Logs
+*.log
+
+# Firmware Binaries & Drivers
+*.bin
+*.cab
+*.sys
+*.cat
+*.exe
+drivers/
+
+# Android / Gradle / Kotlin Build Artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+android-app/local.properties
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+android-app/.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
